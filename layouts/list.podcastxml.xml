@@ -4,9 +4,9 @@
 		<atom:link href="{{ absURL "podcast.xml" }}" rel="self" type="application/rss+xml" />
 		<title>{{ if eq .Title .Site.Title }}{{ .Site.Title | htmlEscape }}{{ else }}{{ with .Title }}{{.}} on {{ end }}{{ .Site.Title | htmlEscape }}{{ end }}</title>
 		<link>{{ .Permalink }}</link>
-		<description>{{ .Site.Params.itunes_description | htmlEscape }}</description>
+		<description>I'm an engineer, music nerd, pianist, armchair theologian, and apparently have plenty to say. Publishing most weekdays, never more than 5 minutes long.</description>
 		<copyright>Copyright {{ .Date.Format "2006" }} {{ .Site.Params.itunes_author | htmlEscape }}</copyright>
-		<itunes:image href="{{ .Site.Params.itunes_cover }}" />
+		<itunes:image href="{{ "images/podcast-cover.jpg" | absURL }}" />
 		<itunes:category text="{{ .Site.Params.itunes_category | htmlEscape }}">
 			<itunes:category text="{{ .Site.Params.itunes_subcategory | htmlEscape }}"></itunes:category>
 		</itunes:category>
