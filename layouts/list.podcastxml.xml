@@ -2,8 +2,8 @@
 <rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:podcast="https://podcastindex.org/namespace/1.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
 	<channel>
 		<atom:link href="{{ absURL "podcast.xml" }}" rel="self" type="application/rss+xml" />
-		<title>{{ if eq .Title .Site.Title }}{{ .Site.Title | htmlEscape }}{{ else }}{{ with .Title }}{{.}} on {{ end }}{{ .Site.Title | htmlEscape }}{{ end }}</title>
-		<link>{{ .Permalink }}</link>
+		<title>I Don't Know Why You're Listening to This</title>
+		<link>https://chrishubbs.com/podcast/</link>
 		<description>I'm an engineer, music nerd, pianist, armchair theologian, and apparently have plenty to say. Publishing most weekdays, never more than 5 minutes long.</description>
 		<copyright>Copyright {{ .Date.Format "2006" }} {{ .Site.Params.itunes_author | htmlEscape }}</copyright>
 		<itunes:image href="{{ "images/podcast-cover.jpg" | absURL }}" />
