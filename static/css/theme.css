@@ -123,6 +123,9 @@ body.is-front .site-footer { margin-top: 0; }
 .panel-foot { display: flex; gap: 16px; padding-top: 12px; margin-top: 8px; font: 500 .8rem var(--ui); }
 .panel-foot a { text-decoration: none; }
 .panel-foot a:hover { text-decoration: underline; }
+.panel-foot { align-items: center; }
+.panel-foot .panel-icon { font-size: 1.15rem; line-height: 1; }
+.panel-foot .panel-icon:hover { opacity: .65; text-decoration: none; }
 
 /* Microposts */
 .panel-micro { background: var(--micro); color: var(--ink); }
